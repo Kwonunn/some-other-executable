@@ -1,5 +1,6 @@
 #include <iostream>
+#include "adder.h"
 
 int main(int argc, const char *argv[]) {
-    std::cout << "Hello there!" << std::endl;
+    std::cout << adder::add_one(5) << std::endl;
 }
